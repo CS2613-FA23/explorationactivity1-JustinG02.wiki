@@ -4,7 +4,7 @@
 
 ## 1. Package/Library Selection
 
-I selected the OpenCV library for Python.
+I selected the OpenCV library for Python for this exploration activity.
 
 ## 2. What is OpenCV?
 
