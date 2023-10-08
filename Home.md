@@ -14,11 +14,13 @@ OpenCV, short for Open Source Computer Vision Library, is an open-source compute
 
 OpenCV serves the purpose of enabling developers to work with images and videos in various ways, including but not limited to: 
 
-- **Image Processing**: You can perform operations like resizing, cropping, rotating, filtering, and thresholding on images. [OpenCV Official Documentation](https://docs.opencv.org/5.x/d7/dbd/group__imgproc.html)
+- **Image Processing**: You can perform operations like resizing, cropping, rotating, filtering, and thresholding on images.
 - **Computer Vision**: OpenCV provides tools for object detection, face recognition, feature extraction, and more.
 - **Machine Learning**: It offers machine learning algorithms for tasks such as image classification and object tracking.
 - **Video Analysis**: You can process and analyze videos, extract frames, and perform real-time video processing.
 - **Camera Calibration**: OpenCV helps in camera calibration and 3D reconstruction.
+
+[OpenCV Official Documentation](https://docs.opencv.org/5.x/)
 
 ### How to Use OpenCV
 
