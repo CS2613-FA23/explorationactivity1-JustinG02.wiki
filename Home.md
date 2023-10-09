@@ -73,7 +73,6 @@ Sample Output:
 ### Real-Time Video Processing
 
 OpenCV allows real-time video processing by capturing frames from a camera or video file and applying various operations. You can create applications for video streaming and processing. Here's a basic example of converting a live video feed to grayscale: [OpenCV Official Documentation](https://docs.opencv.org/4.x/dd/d43/tutorial_py_video_display.html)
-
 ```import numpy as np
 import cv2 as cv
 
@@ -104,8 +103,7 @@ cap.release()
 
 ### Image Thresholding
 
-OpenCV provides various thresholding methods to segment an image into regions of interest based on pixel intensity values. Thresholding can be useful for image binarization and object detection. [OpenCV Official Documentation](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html)
-
+OpenCV provides various thresholding methods to segment an image into regions of interest based on pixel intensity values. Thresholding can be useful for image binarization and object detection. Here's a basic example of image thresholding: [OpenCV Official Documentation](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html)
 ```import cv2 as cv
 import numpy as np
 from matplotlib import pyplot as plt
@@ -134,7 +132,7 @@ Sample Output:
 
 ### Histogram Equalization
 
-OpenCV allows you to enhance the contrast of an image using histogram equalization techniques. [OpenCV Official Documentation](https://docs.opencv.org/3.4/d4/d1b/tutorial_histogram_equalization.html)
+OpenCV allows you to enhance the contrast of an image using histogram equalization techniques. Here's a basic example of histogram equalization: [OpenCV Official Documentation](https://docs.opencv.org/3.4/d4/d1b/tutorial_histogram_equalization.html)
 
 ```from __future__ import print_function
 import cv2 as cv
