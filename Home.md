@@ -28,3 +28,43 @@ To use OpenCV in Python, you first need to install it using pip:
 
 ```bash
 pip install opencv-python
+
+## 3. Functionalities of OpenCV (Continued)
+
+OpenCV provides a wide range of functionalities, and here are some additional features:
+
+### Feature Detection and Matching
+
+OpenCV offers algorithms for detecting and matching features between images, making it useful for tasks like image stitching and object recognition. Here's an example of feature matching:
+
+```python
+import cv2
+
+# Load two images
+img1 = cv2.imread('image1.jpg', 0)
+img2 = cv2.imread('image2.jpg', 0)
+
+# Initialize the feature detector
+detector = cv2.SIFT_create()
+
+# Find key points and descriptors
+kp1, des1 = detector.detectAndCompute(img1, None)
+kp2, des2 = detector.detectAndCompute(img2, None)
+
+# Perform feature matching
+bf = cv2.BFMatcher()
+matches = bf.knnMatch(des1, des2, k=2)
+
+# Apply ratio test
+good_matches = []
+for m, n in matches:
+    if m.distance < 0.75 * n.distance:
+        good_matches.append(m)
+
+# Draw the matches
+img_matches = cv2.drawMatches(img1, kp1, img2, kp2, good_matches, None, flags=cv2.DrawMatchesFlags_NOT_DRAW_SINGLE_POINTS)
+
+# Display the matched image
+cv2.imshow('Feature Matching', img_matches)
+cv2.waitKey(0)
+cv2.destroyAllWindows()```
