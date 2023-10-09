@@ -30,7 +30,7 @@ To use OpenCV in Python, you first need to install it using pip:
 pip install opencv-python
 ```
 
-## 3. Functionalities of OpenCV (Continued)
+## 3. Functionalities of OpenCV
 
 OpenCV provides a wide range of functionalities, and here are some additional features:
 
