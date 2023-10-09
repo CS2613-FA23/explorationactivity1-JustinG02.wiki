@@ -27,7 +27,7 @@ OpenCV serves the purpose of enabling developers to work with images and videos 
 To use OpenCV in Python, you first need to install it using pip:
 
 ```bash
-pip install opencv-python
+pip install opencv-python```
 
 ## 3. Functionalities of OpenCV (Continued)
 
