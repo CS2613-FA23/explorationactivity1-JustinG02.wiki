@@ -36,21 +36,19 @@ OpenCV provides a wide range of functionalities, and here are some additional fe
 
 ### Feature Detection and Matching
 
-OpenCV offers algorithms for detecting and matching features between images, making it useful for tasks like image stitching and object recognition.
+OpenCV offers algorithms for detecting and matching features between images, making it useful for tasks like image stitching and object recognition. [OpenCV Official Documentation](https://docs.opencv.org/5.x/)
 
 ### Real-Time Video Processing
 
-OpenCV allows real-time video processing by capturing frames from a camera or video file and applying various operations. You can create applications for video streaming and processing.
+OpenCV allows real-time video processing by capturing frames from a camera or video file and applying various operations. You can create applications for video streaming and processing. [OpenCV Official Documentation](https://docs.opencv.org/5.x/)
 
 ### Image Thresholding
 
-OpenCV provides various thresholding methods to segment an image into regions of interest based on pixel intensity values. Thresholding can be useful for image binarization and object detection.
+OpenCV provides various thresholding methods to segment an image into regions of interest based on pixel intensity values. Thresholding can be useful for image binarization and object detection. [OpenCV Official Documentation](https://docs.opencv.org/5.x/)
 
 ### Histogram Equalization
 
-OpenCV allows you to enhance the contrast of an image using histogram equalization techniques.
-
-[OpenCV Official Documentation](https://docs.opencv.org/5.x/)
+OpenCV allows you to enhance the contrast of an image using histogram equalization techniques. [OpenCV Official Documentation](https://docs.opencv.org/5.x/)
 
 ## 4. Creation Date
 
