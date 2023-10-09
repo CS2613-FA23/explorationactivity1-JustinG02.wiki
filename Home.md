@@ -94,8 +94,8 @@ while True:
  gray = cv.cvtColor(frame, cv.COLOR_BGR2GRAY)
 
  # Display the resulting frame
- [cv.imshow](https://docs.opencv.org/4.x/df/d24/group__highgui__opengl.html#gaae7e90aa3415c68dba22a5ff2cefc25d)('frame', gray)
- if [cv.waitKey](https://docs.opencv.org/4.x/d7/dfc/group__highgui.html#ga5628525ad33f52eab17feebcfba38bd7)(1) == ord('q'):
+ cv.imshow('frame', gray)
+ if cv.waitKey(1) == ord('q'):
  break
 
 # When everything done, release the capture
