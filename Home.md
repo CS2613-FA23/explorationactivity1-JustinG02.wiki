@@ -65,7 +65,9 @@ img3 = [cv.drawMatches](https://docs.opencv.org/3.4/d4/d5d/group__features2d__dr
 
 plt.imshow(img3),plt.show()
 ```
+
 Output:
+
 ![Feature Detection Output](https://docs.opencv.org/3.4/matcher_result1.jpg)
 
 ### Real-Time Video Processing
