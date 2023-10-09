@@ -42,6 +42,16 @@ OpenCV offers algorithms for detecting and matching features between images, mak
 
 OpenCV allows real-time video processing by capturing frames from a camera or video file and applying various operations. You can create applications for video streaming and processing.
 
+### Image Thresholding
+
+OpenCV provides various thresholding methods to segment an image into regions of interest based on pixel intensity values. Thresholding can be useful for image binarization and object detection.
+
+### Histogram Equalization
+
+OpenCV allows you to enhance the contrast of an image using histogram equalization techniques.
+
+[OpenCV Official Documentation](https://docs.opencv.org/5.x/)
+
 ## 4. Creation Date
 
 OpenCV was created in 1999 by Intel Corporation and later supported by Willow Garage and Itseez. The library has undergone continuous development and updates, with the latest version available as of my knowledge cutoff date being OpenCV 4.x. [Origin of the OpenCV library](https://www.oreilly.com/library/view/mastering-opencv-4/9781789533576/2de0893d-e450-417d-b336-a4143799b43d.xhtml#:~:text=OpenCV%20started%20as%20the%20brainchild,software%20(OSS)%20in%202002.)
