@@ -173,7 +173,7 @@ I selected OpenCV because it is a powerful and versatile library for computer vi
 
 ## 6. Influence on Learning
 
-Learning OpenCV has influenced my understanding of computer vision and image processing techniques. It has allowed me to work on projects related to object detection, image enhancement, feature extraction, and more in many sets and settings including Co-Op work terms.
+Learning OpenCV has influenced my understanding of computer vision and image processing techniques. It has allowed me to work on projects related to object detection, image enhancement, feature extraction, and more in many different sets and settings including Co-Op work terms.
 
 ## 7. Overall Experience
 
