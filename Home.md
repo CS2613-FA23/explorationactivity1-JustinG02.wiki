@@ -8,7 +8,7 @@ I selected the OpenCV library for Python for this exploration activity.
 
 ## 2. What is OpenCV?
 
-OpenCV, short for Open Source Computer Vision Library, is an open-source computer vision and machine learning software library. It is designed to provide a wide range of tools and algorithms for image and video analysis, processing, and manipulation.
+OpenCV, short for Open Source Computer Vision Library, is an open-source computer vision and machine learning software library. It is designed to provide a wide range of tools and algorithms for image and video analysis, processing, and manipulation. [OpenCV Official Documentation](https://docs.opencv.org/5.x/)
 
 ### Purpose
 
